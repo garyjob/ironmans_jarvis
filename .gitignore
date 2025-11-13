@@ -1,0 +1,21 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env
+.env.*
+
+# Logs and run artifacts
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+
+# Model caches (if any)
+*.safetensors
+*.bin
